@@ -8,8 +8,7 @@
 Create your database. Create and execute query "CREATE DATABASE FSR" by Sql Server Management Studio 2014.
 
 ##Second Step
-In the folder of the project, open the folder FSR.DesktopUI, here open file App.config by text editor(Windows Notepad, Notepad++) and change fourth line. In this line:
-<add name="FSR" connectionString="Server=LENOVO-PC\SQLEXPRESS;Database=FSR;Trusted_Connection=True"/>
+In the folder of the project, open the folder FSR.DesktopUI, here open file App.config by text editor(Windows Notepad, Notepad++) and change fourth line. In this line <add name="FSR" connectionString="Server=LENOVO-PC\SQLEXPRESS;Database=FSR;Trusted_Connection=True"/>
 you should change "Lenovo-PC\SQLEXPRESS" into your server name if it has windows authentication, or you have also change "Trusted_Connection=True" into "User=sa;Password=123456;" where "sa" your user name, "123456" your user password.
 
 ##Third Step
