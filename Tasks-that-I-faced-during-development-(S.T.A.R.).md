@@ -5,7 +5,7 @@ Task:
 Designed by me database was not correct
 Action:
 I began to re-design the database
-##Result:
+Result:
 The database is well designed and fully serves its purpose
 
 #Second
