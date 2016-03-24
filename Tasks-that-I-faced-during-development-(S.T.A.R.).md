@@ -1,49 +1,49 @@
 #First
-##Situation:
+Situation:
 Worked on an individual project
-##Task:
+Task:
 Designed by me database was not correct
-##Action:
+Action:
 I began to re-design the database
 ##Result:
 The database is well designed and fully serves its purpose
 
 #Second
-##Situation:
+Situation:
 Worked on an individual project
-##Task:
+Task:
 Display in the program several different size tables
-##Action:
+Action:
 Did each table in its own window
-##Result:
+Result:
 Good displayed tables without compromising design
 
 #Third
-##Situation:
+Situation:
 Worked on an individual project
-##Task:
+Task:
 After the addition of data not updated tables
-##Action:
+Action:
 Add button that allows update data
-##Result:
+Result:
 The user can see the new data in the table after pressing the button
 
 #Fourth
-##Situation:
+Situation:
 Worked on an individual project
-##Task:
+Task:
 Error appeared through which displayed incorrect information about the flight
-##Action:
+Action:
 Fixed bugs in the code
-##Result:
+Result:
 Displaying correct information
 
 #Fifth
-##Situation:
+###Situation:
 Worked on an individual project
-##Task:
+###Task:
 Little time for project development
-##Action:
+###Action:
 I organized my time to finish developing before deadline
-##Result:
+###Result:
 Made the project on time
