@@ -4,13 +4,13 @@
 **Action :** I began to re-design the database  
 **Result :** The database is well designed and fully serves its purpose
 
-#Second
+##Second
 **Situation:** Worked on an individual project  
 **Task:** Display in the program several different size tables  
 **Action:** Did each table in its own window  
 **Result:** Good displayed tables without compromising design  
 
-#Third
+###Third
 **Situation :** Worked on an individual project  
 **Task :** After the addition of data not updated tables  
 **Action :** Add button that allows update data  
